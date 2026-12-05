@@ -1,0 +1,35 @@
+[
+  {
+    "round": "decomposition",
+    "question_id": "dec-02",
+    "total": 20,
+    "max": 20,
+    "categories": [
+      {
+        "name": "Clarifying questions",
+        "score": 5,
+        "max": 5,
+        "feedback": "Auto-estimate for 'Clarifying questions'."
+      },
+      {
+        "name": "Decomposition",
+        "score": 5,
+        "max": 5,
+        "feedback": "Auto-estimate for 'Decomposition'."
+      },
+      {
+        "name": "Risk identification",
+        "score": 5,
+        "max": 5,
+        "feedback": "Auto-estimate for 'Risk identification'."
+      },
+      {
+        "name": "Communication",
+        "score": 5,
+        "max": 5,
+        "feedback": "Auto-estimate for 'Communication'."
+      }
+    ],
+    "summary": "Strong answer - full marks"
+  }
+]
