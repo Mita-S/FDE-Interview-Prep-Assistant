@@ -1,7 +1,7 @@
 {
   "mcpServers": {
     "interview-guides": {
-      "command": ".venv/Scripts/python.exe",
+      "command": "python",
       "args": [
         "mcp/server.py"
       ]

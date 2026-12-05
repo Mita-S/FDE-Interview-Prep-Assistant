@@ -40,8 +40,8 @@ to a middle score.
 Before giving the final number, ground your judgment in what "great" looks
 like for this round: check whether `resources/` has a guide file for it
 (`behavioral-star-guide.md`, `decomposition-guide.md`,
-`system-design-guide.md` - there's no guide for `client-roleplay`, which is
-fine). Read it directly, or fetch it with the `interview-guides` MCP server's
+`system-design-guide.md`, `negotiation-guide.md` for `client-roleplay`).
+Read it directly, or fetch it with the `interview-guides` MCP server's
 `get_guide` tool if it's connected this session; either source is fine, use
 whichever is available. Skip this step only if no guide exists for the
 round.

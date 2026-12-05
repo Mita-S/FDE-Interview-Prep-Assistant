@@ -16,7 +16,13 @@ CHECKS = [
 def main() -> None:
     failed = False
     for cmd in CHECKS:
-        result = subprocess.run(cmd, cwd=PROJECT_ROOT, capture_output=True, text=True)
+        try:
+            result = subprocess.run(cmd, cwd=PROJECT_ROOT, capture_output=True, text=True)
+        except FileNotFoundError:
+            failed = True
+            print(f"$ {' '.join(cmd)}", file=sys.stderr)
+            print(f"Not found: {cmd[0]}. Run 'pip install -r requirements.txt' into .venv first.", file=sys.stderr)
+            continue
         if result.returncode != 0:
             failed = True
             print(f"$ {' '.join(cmd)}", file=sys.stderr)

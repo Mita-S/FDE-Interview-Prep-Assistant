@@ -54,6 +54,9 @@ pytest -q
 - **`.claude/commands/report.md`** — `/report` summarizes practice history
   from `data/results.json`
 - **`mcp/server.py`** — an MCP server (`interview-guides`) exposing the
-  `resources/` guides as `list_guides()` / `get_guide(name)` tools
+  `resources/` guides as `list_guides()` / `get_guide(name)` tools.
+  `.mcp.json` launches it with the bare `python` on `PATH`, so activate the
+  venv (see "How to run") in whatever shell starts your MCP client first —
+  otherwise `fastmcp` won't be importable
 
 See [CLAUDE.md](CLAUDE.md) for full conventions and guardrails.
